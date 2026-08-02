@@ -1,0 +1,28 @@
+const eye=document.getElementById("eye");
+const password=document.getElementById("password");
+
+eye.onclick=function(){
+
+if(password.type==="password"){
+
+password.type="text";
+eye.classList.remove("fa-eye");
+eye.classList.add("fa-eye-slash");
+
+}else{
+
+password.type="password";
+eye.classList.remove("fa-eye-slash");
+eye.classList.add("fa-eye");
+
+}
+
+}
+
+document.querySelector("form").addEventListener("submit",function(e){
+
+e.preventDefault();
+
+window.location.href="dashboard.html";
+
+});
